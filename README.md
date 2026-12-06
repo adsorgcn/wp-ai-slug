@@ -71,4 +71,4 @@ MIT。欢迎 PR。
 
 ---
 
-*作者:[静水流深](https://github.com/adsorgcn) — 中国第一代跨境互联网建设者。搭积木,不造轮子。*
+*作者:[iLang Inc.](https://ilang.ai) — 创始人是中国第一代跨境互联网建设者。搭积木,不造轮子。*

@@ -6,8 +6,8 @@
  * Version: 1.1.1
  * Requires at least: 6.0
  * Requires PHP: 7.4
- * Author: 静水流深 (adsorgcn)
- * Author URI: https://github.com/adsorgcn
+ * Author: iLang Inc.
+ * Author URI: https://ilang.ai
  * License: MIT
  * License URI: https://opensource.org/licenses/MIT
  * Text Domain: ilang-readable-slugs

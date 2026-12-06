@@ -1,4 +1,4 @@
-# Copyright (C) 2026 静水流深 (adsorgcn)
+# Copyright (C) 2026 iLang Inc.
 # This file is distributed under the MIT.
 msgid ""
 msgstr ""
@@ -29,12 +29,12 @@ msgstr "用 AI 把非英文标题变成干净好读的英文链接。生成失�
 
 #. Author of the plugin
 #: ilang-readable-slugs.php
-msgid "静水流深 (adsorgcn)"
+msgid "iLang Inc."
 msgstr ""
 
 #. Author URI of the plugin
 #: ilang-readable-slugs.php
-msgid "https://github.com/adsorgcn"
+msgid "https://ilang.ai"
 msgstr ""
 
 #: ilang-readable-slugs.php:33
